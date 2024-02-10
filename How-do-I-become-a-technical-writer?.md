@@ -71,32 +71,32 @@ Today, the most modern technical writing workflows include the following tools:
 * 🌐 [How To Automate Documentation Workflow For Developers](https://www.smashingmagazine.com/2021/08/automate-documentation-workflow-for-developers/?rel=everuthingtechnicalwriting.com)
 
 ## Step 4. Determine a career direction
-you can decide to be a specialist, or you can decide to make yourself as generally applicable as possible. decide, do you want to...
+As discussed earlier, there are many different roads a technical writer can go down, and there are different company types in tech, too.
 
-    write API docs for software?
-    write about infrastructure and cloud technology?
-    write about specialized tech, such as fintech or ML?
+Now that you've learned a bit about the tech world, ask yourself: do you want to...
 
- 
-if you want to go into infrastructure, then you can divide your time learning more about networking, servers, and cloud tools such as storage solutions and VPC topologies.
+- Write API and usage docs for software?
+- Write about infrastructure and Cloud technology?
+- Write about specialized tech, such as machine learning and AI?
 
-devops lays smack dab between software and infrastructure. anything with a kern towards devops, learn kubernetes, docker as a baseline.
+What you are most interested in can inform what you spend your time learning about as well as the direction you take to begin building your portfolio. If you want to go into infrastructure, for example, then you can divide your time learning more about networking, servers, and Cloud tools such as storage solutions and VPC topologies.
 
-if you want to go into software, learn more about programming. take a few basic classes in languages like Python and Ruby. take a couple classes in JavaScript.
+If you want to go into software, learn more about programming. Take a few basic classes in common languages. Python and Ruby are good starter languages; Golang is another good option for something a bit more "advanced."
 
-now it's time to build your portfolio.
+DevOps lays smack dab between software and infrastructure. For anything with a kern towards DevOps, learn things like Kubernetes and Docker as a baseline.
 
-but where to start?
+### What kind of company do you want to work for?
+For a career path, you may also want to question whether or not you want to work at a **corporate** environment, or at a **startup.** If you're new to the tech world, here's the basic difference.
 
-the ideal place to start is with personal projects and open source software.
-here is the autodidact's course plan for...
+- **Corporate** companies have been around longer (typically 10+ years), and have much larger staffs. Typically, corporate workplaces hiring for technical writers will have a team of writers. Their processes will usually be very structured and regimented. Company culture and cadence is typically slower, but there is also considerably more support available. Corporate jobs also tend to be much more stable compared to startup jobs, and are lower risk, however they often pay a bit less than startups.
 
-    technical writing tool chain (common)
+- **Startups** may have only been around for a year or less - around 5 years is considered "old" for a startup. Startups are typically trying to race to market with something new and special. Their funding usually comes from venture capital firms. They will usually have much smaller staffs that corporate companies, which often means that everyone is doing multiple different things within the company. Company culture and cadence is often extremely fast, autonomy is usually higher, but there is less support available. Startups frequently fail, go under, or need to make significant layoffs. They are higher risk, but also often pay better. It is also fairly common for small startups to hire only one technical writer.
 
+## Step 5. Building a portfolio
 
-    writing for software
-    writing for a devops focus
-    writing for infrastructure/cloud computing
+Now it's time to finally begin building a portfolio. But where to start?
+
+If you have no other resources, the ideal place to start is with personal projects and/or Open Source software projects.
 
 > [!NOTE]
 If you're new to tech, try not to be discouraged. It is very common to apply to many, many jobs before even getting an interview or an offer.
