@@ -1,4 +1,4 @@
-# How to become a technical writer
+# Becoming a technical writer
 > [!TIP]
 To learn more about what technical writing is, and to gain other perspectives on how to enter this career path, see [the Resources section of the repo README](https://github.com/microcosem/awesome-technical-writing?tab=readme-ov-file#resources).
 
