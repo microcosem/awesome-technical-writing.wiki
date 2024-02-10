@@ -1,7 +1,9 @@
 # 🎉 Welcome!
 Technical Writing. Documentation Engineering. DX Engineering. DocOps. All these terms and then some are used to describe the various shapes and forms that being a documentation author can take. It can be a confusing, often obfuscated road - to make matters worse, "technical writing" can mean very different things to different people and different organizations.
 
-Indeed, the term "technical writing" can encompass anything from documenting APIs to documenting how airplanes work. It can mean anything from producing hard copy manuals for medical equipment to writing digital documentation for the most abstract concepts in tech.
+Indeed, the term "technical writing" can encompass anything from documenting APIs to documenting how airplanes work. It can mean anything from producing hard copy manuals for medical equipment, to writing digital documentation for the most abstract concepts in tech. In short, "technical writing" can mean a lot of different things.
+
+This guide, in concert with the awesome-technical-writing to which it is attached, is specifically oriented towards those trying to break into technical writing **for software and digital infrastructure (ie. Cloud platforms)**.
 
 # Turn these notes into something good
 
