@@ -47,7 +47,7 @@ Regardless of the specific field, in order to work for a contemporary, agile com
 * Project management
 * Go-to-market (GTM) strategies
 
-## Step 3. Build your tech writing skillset
+## Step 2. Build your tech writing skillset
 Once you have a grasp on the basics of technology and how tech companies function, the next stage is to build your own skills.
 
 Today, the most modern technical writing workflows include the following tools:
@@ -70,7 +70,7 @@ Today, the most modern technical writing workflows include the following tools:
 * 🌐 [A Technical Writer's Introduction to Docs as Code](https://www.everythingtechnicalwriting.com/dosc-as-code/)
 * 🌐 [How To Automate Documentation Workflow For Developers](https://www.smashingmagazine.com/2021/08/automate-documentation-workflow-for-developers/?rel=everuthingtechnicalwriting.com)
 
-## Step 4. Determine a career direction
+## Step 3. Determine a career direction
 As discussed earlier, there are many different roads a technical writer can go down, and there are different company types in tech, too.
 
 Now that you've learned a bit about the tech world, ask yourself: do you want to...
@@ -92,7 +92,7 @@ For a career path, you may also want to question whether or not you want to work
 
 - **Startups** may have only been around for a year or less - around 5 years is considered "old" for a startup. Startups are typically trying to race to market with something new and special. Their funding usually comes from venture capital firms. They will usually have much smaller staffs than corporate companies, which often means that everyone is doing multiple different things within the company. Company culture and cadence is often extremely fast, autonomy is usually higher, but there is less support available. Startups frequently fail, go under, or need to make significant layoffs. They are higher risk, but also often pay better. It is also fairly common for small startups to hire only one technical writer.
 
-## Step 5. Building a portfolio
+## Step 4. Build your portfolio
 
 Now it's time to finally begin building a portfolio. But where to start?
 
