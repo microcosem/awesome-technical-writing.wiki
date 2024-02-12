@@ -96,7 +96,13 @@ For a career path, you may also want to question whether or not you want to work
 
 Now it's time to finally begin building a portfolio. But where to start?
 
-If you have no other resources, the ideal place to start is with personal projects and/or Open Source software projects.
+If you have no other resources, the ideal place to start is with personal projects and/or Open Source software projects. Look for Open Source software that is actually being used by engineers today, or a cool project (such as MkDocs) that might be easy to wrap your head around but could use some documentation. Ask your engineering friends or people in your network if they're working on anything that needs to be documented - or, if you're intrepid, try doing something technical that you've never done before, and write a blog post about your experience and what you learned. Alternatively, if you're following the documentation of an Open Source project, **make a PR** to improve their documentation if you find errors. Be sure to include all the projects and work you've done on your resume, and save the things you write as portfolio pieces.
+
+## Step 5. Applying to jobs
 
 > [!NOTE]
 If you're new to tech, try not to be discouraged. It is very common to apply to many, many jobs before even getting an interview or an offer.
+
+Getting a job in tech can be *really* difficult. It's normal to apply to many jobs and get many rejections. To conserve your energy and your emotional well-being, try to stick to applying to jobs you actually *want.* Look for Technical Writing, DX Engineering, or Documentation Engineering jobs, and seek out those that require only a few years of experience.
+
+> 🚧 I will be adding more information about crafting resumes and portfolios here soon!
