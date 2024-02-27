@@ -7,7 +7,7 @@ Indeed, the term "technical writing" can encompass anything from documenting API
 This guide, in concert with the awesome-technical-writing to which it is attached, is specifically oriented towards those trying to break into technical writing **for software and digital infrastructure (ie. Cloud platforms)**. Throughout this wiki, several of the resources listed in the adjoining repository will be referenced (and linked).
 
 > [!NOTE]
-The contents of this wiki are written from the experiences of a few individuals, informed by our understanding of the industry as it exists today. Your mileage - and the journey itself - may look different to you.
+The contents of this wiki are written from the experiences of a few individuals, informed by our understanding of the industry as it exists today. Your mileage - and the journey itself - may vary.
 
 ## What is technical writing, actually?
 In general, when we ask the question, "what is technical writing?", the most common answer is to say that technical writers produce *documentation* on the *product* a given company builds. This documentation could be fully internal, fully external, or a hybrid of the two.
