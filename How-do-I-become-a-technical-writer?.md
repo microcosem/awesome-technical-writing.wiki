@@ -23,7 +23,7 @@ The first step is always going to be the same.
 ## Step 1. Learn the basics
 If you are transitioning from an engineering role, you may already have the technical skills to get started. If you aren't coming from an engineering background, though, it is imperative to learn the fundamentals of both technology and how modern-day tech companies work.
 
-### Learn the fundamentals of technology
+### Learn the fundamentals of digital technology
 Even if you aim to go into a relatively niche field (such as blockchain or ML/AI), learning the fundamentals of digital technology is imperative for any tech writing role at virtually any company.
 
 * Networking
@@ -49,6 +49,8 @@ Regardless of the specific field, in order to work for a contemporary, agile com
 
 ## Step 2. Build your tech writing skillset
 Once you have a grasp on the basics of technology and how tech companies function, the next stage is to build your own skills.
+
+A very good, **free** starting point for beginners are 📖 [Google's Technical Writing courses](https://developers.google.com/tech-writing).
 
 Today, the most modern technical writing workflows include the following tools:
 
