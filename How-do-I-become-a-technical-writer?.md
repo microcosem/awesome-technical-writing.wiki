@@ -64,7 +64,7 @@ Today, the most modern technical writing workflows include the following tools:
 * [Static site generators](https://www.cloudflare.com/learning/performance/static-site-generator/)
 * [Docs-as-code (DaC) workflows](https://www.doctave.com/docs-as-code)
 * [DITA frameworks](https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture)
-  * Especially [Diátaxis](https://diataxis.fr/?ref=lhargil.com)
+  * Especially [Diátaxis](https://diataxis.fr/)
 
 ### Related resources
 * 🌐 [Docs Like Code](https://www.docslikecode.com/) (the website)
