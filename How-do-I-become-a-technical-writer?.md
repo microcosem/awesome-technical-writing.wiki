@@ -96,7 +96,14 @@ For a career path, you may also want to question whether or not you want to work
 
 Now it's time to finally begin building a portfolio. But where to start?
 
-If you have no other resources, the ideal place to start is with personal projects and/or Open Source software projects. Look for Open Source software that is actually being used by engineers today, or a cool project (such as MkDocs) that might be easy to wrap your head around but could use some documentation. Ask your engineering friends or people in your network if they're working on anything that needs to be documented - or, if you're intrepid, try doing something technical that you've never done before, and write a blog post about your experience and what you learned. Alternatively, if you're following the documentation of an Open Source project, **make a PR** to improve their documentation if you find errors. Be sure to include all the projects and work you've done on your resume, and save the things you write as portfolio pieces.
+If you have no other resources, the ideal place to start is with personal projects and/or Open Source software projects. Look for Open Source software that is actually being used by engineers today, or a cool project (such as MkDocs) that might be easy to wrap your head around but could use some documentation. Ask your engineering friends or people in your network if they're working on anything that needs to be documented - or, if you're intrepid, try doing something technical that you've never done before, and write a blog post about your experience and what you learned.
+
+Alternatively, if you're following the documentation of an Open Source project, **make a PR** to improve their documentation if you find errors. Be sure to include all the projects and work you've done on your resume, and save the things you write as portfolio pieces.
+
+### Open Source projects with Open Source docs
+Looking for some projects to contribute to? Here are some with public repos. Contributing to these (even just a little!) could in turn punch up your portfolio:
+- [Camunda](https://github.com/camunda/camunda-docs/) (camunda/camunda-docs)
+- [Cloudflare](https://github.com/cloudflare/cloudflare-docs) (cloudflare/cloudflare-docs)
 
 ## Step 5. Applying to jobs
 
