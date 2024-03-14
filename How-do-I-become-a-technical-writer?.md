@@ -50,7 +50,7 @@ Regardless of the specific field, in order to work for a contemporary, agile com
 ## Step 2. Build your tech writing skillset
 Once you have a grasp on the basics of technology and how tech companies function, the next stage is to build your own skills.
 
-A very good, **free** starting point for beginners are 📖 [Google's Technical Writing courses](https://developers.google.com/tech-writing).
+A very good, **free** starting point for beginners is 📖 [Google's Technical Writing course material](https://developers.google.com/tech-writing).
 
 Today, the most modern technical writing workflows include the following tools:
 
